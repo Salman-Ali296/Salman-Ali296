@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/github-cover.png" alt="Salman Ali — Full-Stack Developer &amp; Applied AI" width="100%">
+  <img src="./github-cover.png" alt="Salman Ali — Full-Stack Developer &amp; Applied AI" width="100%">
 </p>
 
 # Hi, I’m Salman Ali
